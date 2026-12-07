@@ -1,0 +1,7 @@
+-Technologies: Databricks, SQL.
+-Developed an HR Attrition Dashboard to analyze employee turnover and identify key factors influencing attrition.
+-Performed data analysis across departments, job roles, gender, education, salary bands, and experience levels using SQL queries.
+-Created SQL queries using aggregations, GROUP BY, CASE WHEN, and other SQL functions to calculate attrition rates and identify employee exit patterns.
+-Conclusion:
+-Identified higher attrition trends among Junior Analysts, Analytics and Technology departments, and employees with 3–5 years of experience.
+-Analyzed salary patterns and employee exit reasons, providing recommendations for salary reviews, career progression, and improved employee retention.
